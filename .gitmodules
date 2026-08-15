@@ -1,0 +1,3 @@
+[submodule "Desktop/ff"]
+	path = Desktop/ff
+	url = git@github.com:constantinmiro/repo1.git
